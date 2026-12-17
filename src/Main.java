@@ -35,6 +35,7 @@ public class Main {
                         System.out.println(String.format("Error: Expected integer size. Locker %d is not built", i));
                     }
                 }
+                lockerCreated = true;
                 continue;
             }
             qu = scanner.nextLine();
